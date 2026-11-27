@@ -1,0 +1,149 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Poppins',sans-serif;
+    box-sizing: border-box;
+    
+
+}
+body{
+    background: #222;
+}
+.cards{
+    background: rgb(232, 154, 51);
+    color: #fff;
+    width: 90%;
+    max-width: 470px;
+    margin: 100px,auto 0;
+    /* text-align: center; */
+    border-radius: 20px;
+    padding: 40px 35px;
+    color: whitesmoke
+    display flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 150px;
+    margin-top: 100px;
+    flex-direction: column;
+}
+.search{
+    display: flex;
+    align-items: center;
+    border: 1px solid red;
+    border-radius: 25px;
+    border: none;
+    width: 70%;
+    height: 70px;
+    text-align: center;
+    margin-left: 65px;
+
+
+}
+.search input{
+    padding: 8px;
+    margin-right: 8px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    margin-right: 20px;
+    border: #111010;
+}
+.search button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 4px;
+}
+.search button img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.weather{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+    justify-content: space-between;
+    flex-direction: column;
+    
+}
+.weather{
+    display: none;
+
+}
+.weather-icon{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-left: 150px;
+
+}
+.deg{
+ text-align: center;
+ margin-top: 15px;
+ font-weight: 900;
+ font-size: xx-large;
+}
+.deg h1{
+    font-weight: 900;
+}
+.city
+{
+    text-align: center;
+    margin-top: 10px;
+}
+.cols{
+  /* margin-right: 250px; */
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+  gap:8px;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 20px;
+  /* box-sizing: border-box; */
+}
+
+.humidity{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 100px;
+    width: 80%;
+
+
+}
+.humidity img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    gap: 8px;
+}
+.humidity p{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.windspeed {
+    display: flex;
+    align-items: center;margin-left: 30px;
+    gap: 8px;
+
+    
+}
+.windspeed img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+.windspeed h4{
+    font-size: small;
+}
+.windspeed p{
+    white-space: nowrap;
+}
